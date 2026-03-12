@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Lexend:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="Logo"> AutoSphere </div>
+        <div class="navbar-links">
+            <a href="#" class="activate">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">About Us</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Cars for sale with good prices<br>and the best quality</h1>
+            <p>Make &amp; Model</p>
+            <div class="search-box">
+                <div class="search-group">
+                    <label>Make</label>
+                    <select>
+                        <option value="">Select Make ▾</option>
+                        <option>BMW</option>
+                        <option>Honda</option>
+                        <option>Volkswagen</option>
+                        <option>Toyota</option>
+                        <option>Ford</option>
+                    </select>
+                </div>
+                <div class="search-group">
+                    <label>Model</label>
+                    <select>
+                        <option value="">Select Model ▾</option>
+                        <option>Series 3</option>
+                        <option>Civic Type R</option>
+                        <option>Golf GTI</option>
+                        <option>Camry</option>
+                    </select>
+                </div>
+                <div class="search-group">
+                    <label>ZIP Code</label>
+                    <input type="text" placeholder="ZIP Code" />
+                </div>
+                <button class="search-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARS -->
+    <section class="cars-section">
+        <div class="cars-header">
+            <h2>Featured Listings</h2>
+        </div>
+        <div class="cars-grid" id="carsGrid"></div>
+        <div class="carousel-nav">
+            <button class="arrow-btn" onclick="nextPage()">&#8250;</button>
+        </div>
+    </section>
+
+    <!-- TRUST / REVIEWS -->
+    <section class="trust-section">
+        <div class="trust-content">
+            <h2>Descubre por qué más de <span>300.000 clientes</span> ya confiaron en AutoSphere</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="reviewer">
+                        <img class="reviewer-avatar" src="https://i.pravatar.cc/100?img=47" alt="Mariana L." />
+                        <div>
+                            <div class="reviewer-name">Mariana L.</div>
+                            <div class="reviewer-role">Vendedora</div>
+                        </div>
+                    </div>
+                    <p class="review-text">He confiado cada la plataforma perfecta para conectarme con compradores. El
+                        proceso de comunicación con los vendedores fue directo y transparente. Pero también fue fácil y
+                        me llevó desde el inicio hasta el cierre de la compra.</p>
+                    <div class="stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer">
+                        <img class="reviewer-avatar" src="https://i.pravatar.cc/100?img=12" alt="Juan M." />
+                        <div>
+                            <div class="reviewer-name">Juan M.</div>
+                            <div class="reviewer-role">Comprador</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Publicar mi auto fue súper sencillo. En menos de una hora ya tenía
+                        respuestas. La plataforma me guió para la información que buscaba sobre vehículos y agregó todos
+                        los detalles del vendedor. Recibí mensajes de compradores interesados en poco días y logré
+                        venderme rápido.</p>
+                    <div class="stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer">
+                        <img class="reviewer-avatar" src="https://i.pravatar.cc/100?img=25" alt="Carlos M." />
+                        <div>
+                            <div class="reviewer-name">Carlos M.</div>
+                            <div class="reviewer-role">Comprador</div>
+                        </div>
+                    </div>
+                    <p class="review-text">La verdad me sorprendió lo fácil que fue encontrar el auto que quería. La
+                        página hace buenos filtros para detallar aún más mi búsqueda. Pude contactar al vendedor
+                        directamente. El proceso fue rápido y sin complicaciones.</p>
+                    <div class="stars">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>AutoSphere</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>+34 123-456-789<br>info@autosphere.com<br>Tijuana B.C.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Redes Sociales</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 AutoSphere. Todos los derechos reservados.
+        </div>
+    </footer>
